@@ -1,0 +1,23 @@
+# 100 Days of Python
+
+Documenting my journey and evolution through the **100 Days of Code: The Complete Python Pro Bootcamp** by Dr. Angela Yu. 
+
+This repository is also a space to practice Git, GitHub, and clean code organization. Each folder corresponds to a day of the challenge, containing practice exercises and a main project. I will be updating this index as I progress.
+
+## Index
+
+- [x] **[Day 1](Day1)**: Working with Variables in Python to Manage Data
+  - Exercises: [bandgenerator.py](Day1/bandgenerator.py)
+- [x] **[Day 2](Day2)**: Understanding Data Types and How to Manipulate Strings
+  - Exercises: [datatypes.py](Day2/datatypes.py) | Main Project: [main.py](Day2/main.py) (Tip Calculator)
+- [x] **[Day 3](Day3)**: Control Flow and Logical Operators
+  - Exercises: [bmi.py](Day3/bmi.py), [even_odd.py](Day3/even_odd.py), [pizzadelivery.py](Day3/pizzadelivery.py) | Main Project: [treasureGame.py](Day3/treasureGame.py)
+- [x] **[Day 4](Day4)**: Randomisation and Python Lists
+  - Exercises: [heads_tails.py](Day4/heads_tails.py), [random_name.py](Day4/random_name.py) | Main Project: [rock_paper_scissors.py](Day4/rock_paper_scissors.py)
+- [x] **[Day 5](Day5)**: Python Loops
+  - Exercises: [for_loop_challenges.py](Day5/for_loop_challenges.py) | Main Project: [password_generator.py](Day5/password_generator.py)
+- [x] **[Day 6](Day6)**: Python Functions & Karel
+- [x] **[Day 7](Day7)**: Hangman
+  - Main Project: [hangman.py](Day7/hangman.py)
+- [x] **[Day 8](Day8)**: Function Parameters & Caesar Cipher
+  - Exercises: [functions.py](Day8/functions.py), [love_calc.py](Day8/love_calc.py) | Main Project: [caeser_cipher.py](Day8/caeser_cipher.py)
