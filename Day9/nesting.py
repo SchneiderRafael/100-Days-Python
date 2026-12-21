@@ -42,7 +42,9 @@ final_dictionary = {
     "c": 7,
 }
 
-starting_dictionary["C"] = 7
+# add an item and change content of dictionary
+starting_dictionary["c"] = 7
 final_dictionary = starting_dictionary
 
 print(final_dictionary)
+
