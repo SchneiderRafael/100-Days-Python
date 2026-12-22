@@ -21,3 +21,5 @@ This repository is also a space to practice Git, GitHub, and clean code organiza
   - Main Project: [hangman.py](Day7/hangman.py)
 - [x] **[Day 8](Day8)**: Function Parameters & Caesar Cipher
   - Exercises: [functions.py](Day8/functions.py), [love_calc.py](Day8/love_calc.py) | Main Project: [caeser_cipher.py](Day8/caeser_cipher.py)
+- [x] **[Day 9](Day9)**: Dictionaries, Nesting and the Secret Auction
+  - Exercises: [dictionary.py](Day9/dictionary.py), [nesting.py](Day9/nesting.py) | Main Project: [auction.py](Day9/auction.py)
