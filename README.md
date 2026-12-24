@@ -25,3 +25,5 @@ This repository is also a space to practice Git, GitHub, and clean code organiza
   - Exercises: [dictionary.py](Day9/dictionary.py), [nesting.py](Day9/nesting.py) | Main Project: [auction.py](Day9/auction.py)
 - [x] **[Day 10](Day10)**: Functions with Outputs
   - Exercises: [function_outputs.py](Day10/function_outputs.py), [leap_year.py](Day10/leap_year.py) | Main Project: [calculator.py](Day10/calculator.py)
+- [x] **[Day 11](Day11)**: The Blackjack Capstone Project
+  - Main Project: [blackjack.py](Day11/blackjack.py)
