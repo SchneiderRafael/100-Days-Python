@@ -27,3 +27,5 @@ This repository is also a space to practice Git, GitHub, and clean code organiza
   - Exercises: [function_outputs.py](Day10/function_outputs.py), [leap_year.py](Day10/leap_year.py) | Main Project: [calculator.py](Day10/calculator.py)
 - [x] **[Day 11](Day11)**: The Blackjack Capstone Project
   - Main Project: [blackjack.py](Day11/blackjack.py)
+- [x] **[Day 12](Day12)**: Scope & Number Guessing Game
+  - Exercises: [prime_number_checker.py](Day12/prime_number_checker.py) | Main Project: [guess_number.py](Day12/guess_number.py) 
