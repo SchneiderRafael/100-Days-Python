@@ -29,3 +29,7 @@ This repository is also a space to practice Git, GitHub, and clean code organiza
   - Main Project: [blackjack.py](Day11/blackjack.py)
 - [x] **[Day 12](Day12)**: Scope & Number Guessing Game
   - Exercises: [prime_number_checker.py](Day12/prime_number_checker.py) | Main Project: [guess_number.py](Day12/guess_number.py) 
+- [x] **[Day 13](Day13)**: Debugging: How to Find and Fix Errors in your Code
+  - Exercises: [debugging.py](Day13/debugging.py)
+- [x] **[Day 14](Day14)**: Higher Lower Game Project
+  - Main Project: [higher_lower.py](Day14/higher_lower.py)
