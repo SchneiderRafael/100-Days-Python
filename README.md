@@ -33,3 +33,7 @@ This repository is also a space to practice Git, GitHub, and clean code organiza
   - Exercises: [debugging.py](Day13/debugging.py)
 - [x] **[Day 14](Day14)**: Higher Lower Game Project
   - Main Project: [higher_lower.py](Day14/higher_lower.py)
+  
+  ### Intermediate
+- [x] **[Day 15](Day15)**: Local Development Environment Setup & the Coffee Machine
+  - Main Project: [coffee_machine.py](Day15/coffee_machine.py)

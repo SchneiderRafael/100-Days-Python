@@ -2,6 +2,7 @@ menu = {
     "espresso": {
         "ingredients": {
             "water": 50,
+            "milk": 0,
             "coffee": 18,
         },
         "cost": 1.5,
@@ -27,58 +28,77 @@ menu = {
 resources = {
     "water": 300, 
     "milk": 200,
-    "coffe": 100,   
+    "coffee": 100,   
+    "money": 0,
 }
+def deduct_resources(order):
+        water_result = resources["water"] - menu[order]["ingredients"]["water"]
+        resources["water"] = water_result
 
-# TODO: print a report of all coffee machine resources
+        milk_result = resources["milk"] - menu[order]["ingredients"]["milk"]
+        resources["milk"] = milk_result
 
-order = input("What would you like? (espresso/latte/cappuccino) ")
+        coffe_result = resources["coffee"] - menu[order]["ingredients"]["coffee"]
+        resources["coffee"] = coffe_result
 
-# turn off machine if user types off
-if order == "off":
-    exit()
-# when user typer "report" print a report of the resources
-if order == "report":
-    print("Water:", resources["water"])
-    print("Milk:", resources["milk"])
-    print("Coffee:", resources["coffe"])
-# when user makes an order, should check the resources to see if the machine can make the drink
+def payment(order):
+    quarter = 0.25
+    dime = 0.10
+    nickel = 0.05 
+    amount = 0
 
-if order == "espresso":
-    water_result = resources["water"] - menu["espresso"]["ingredients"]["water"]
-    resources["water"] = water_result
-    
-    coffe_result = resources["coffe"] - menu["espresso"]["ingredients"]["coffee"]
-    resources["coffe"] = coffe_result
-    print(resources)
+    while True:  
+        print("Insert coins")
+        quarters = float(input("how many quarters: "))
+        total_quarters = quarters * quarter 
+        dimes = float(input("how many dimes: "))
+        total_dimes = dimes * dime
+        nickels = float(input("how many nickels: "))
+        total_nickels = nickels * nickel
 
-if order == "latte":
-    water_result = resources["water"] - menu["latte"]["ingredients"]["water"]
-    resources["water"] = water_result
+        inserted_money = total_quarters + total_dimes + total_nickels
+        amount = amount + inserted_money
+        
+        if amount < menu[order]["cost"]:
+            print("Not enough money")
+            print(f" You've inserted ${round(amount, 3)} you still need ${round(menu[order]["cost"] - amount, 3)}")
+        else:
+            break
+    print(f"You've inserted ${round(amount, 3)} dolars")
+    change = amount - menu[order]["cost"]
+    print(f"Your change: ${round(change, 3)}")
+    resources["money"] = resources["money"] + menu[order]["cost"]
 
-    milk_result = resources["milk"] - menu["latte"]["ingredients"]["milk"]
-    resources["milk"] = milk_result
 
-    coffe_result = resources["coffe"] - menu["latte"]["ingredients"]["coffee"]
-    resources["coffe"] = coffe_result
-    print(resources)
+while True:
+    order = input("What would you like? (espresso/latte/cappuccino) ").lower()
 
-if order == "cappuccino":
-    water_result = resources["water"] - menu["cappuccino"]["ingredients"]["water"]
-    resources["water"] = water_result
+    if order == "off":
+        break
 
-    milk_result = resources["milk"] - menu["cappuccino"]["ingredients"]["milk"]
-    resources["milk"] = milk_result
+    if order == "report":
+        print(f"Water: {resources["water"]}ml")
+        print(f"Milk: {resources["milk"]}ml")
+        print(f"Coffee: {resources["coffee"]}g")
+        print(f"Money: ${resources["money"]}")
+        continue
 
-    coffe_result = resources["coffe"] - menu["cappuccino"]["ingredients"]["coffee"]
-    resources["coffe"] = coffe_result
-    print(resources)
-# process coins: should only output the order when user payed in full for the drink 1 quarter 2 dimes 1 nickel 2 pennies
-# 0.25 + 0.1 x2 + 0.05 + 0.01 x2 = $0.52
+    if order not in menu:
+        print("Invalid input")
+        continue
 
-#check if the user inserted enough coins, if not, return the coins. 
-# if yes, give the drink and add the money as profit in the next report   
-# if user inserted too much money, should get the change back
+    missing = []
+    for item in menu[order]["ingredients"]:
+        if resources[item] < menu[order]["ingredients"][item]:
+            print(f"Not enough {item} to make the order")
+            missing.append(item)
+    if missing == []:
+        print(f"Total order cost: ${menu[order]["cost"]}")
+        payment(order)
+        deduct_resources(order)
+        print(f"Here is your {order}")
 
-# if transaction was succsessful and there is enough resources, should deduct from the resources, add the money 
-# and tell the user, here is your x 
+
+
+
+
