@@ -37,3 +37,5 @@ This repository is also a space to practice Git, GitHub, and clean code organiza
   ### Intermediate
 - [x] **[Day 15](Day15)**: Local Development Environment Setup & the Coffee Machine
   - Main Project: [coffee_machine.py](Day15/coffee_machine.py)
+- [x] **[Day 16](Day16)**: Object Oriented Programming (OOP)
+  - Exercises: [oop.py](Day16/oop.py) | Main Project: [main.py](Day16/main.py)
