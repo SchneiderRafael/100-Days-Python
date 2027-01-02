@@ -39,3 +39,5 @@ This repository is also a space to practice Git, GitHub, and clean code organiza
   - Main Project: [coffee_machine.py](Day15/coffee_machine.py)
 - [x] **[Day 16](Day16)**: Object Oriented Programming (OOP)
   - Exercises: [oop.py](Day16/oop.py) | Main Project: [main.py](Day16/main.py)
+- [x] **[Day 17](Day17)**: Creating Classes & the Quiz Project
+  - Exercises: [true_or_false.py](Day17/true_or_false.py) | Main Project: [main.py](Day17/main.py) (Quiz Game) | Supporting Files: [data.py](Day17/data.py), [question_model.py](Day17/question_model.py), [quiz_brain.py](Day17/quiz_brain.py)
